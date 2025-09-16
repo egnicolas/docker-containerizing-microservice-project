@@ -1,4 +1,4 @@
-# VProfile Microservices Containerization - DevOps Portfolio Project
+# VProfile Containerization - DevOps Portfolio Project
 
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)](https://www.docker.com/)
 [![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)](https://nginx.org/)
@@ -9,7 +9,7 @@
 
 ## 🎯 Project Overview
 
-This project demonstrates **containerized multi-tier microservices infrastructure** using Docker and Docker Compose. It showcases my ability to orchestrate complex backend environments with **Infrastructure as Code (IaC)** and containerization best practices.
+This project demonstrates **containerized multi-tier infrastructure** using Docker and Docker Compose. It showcases my ability to orchestrate complex backend environments with **Infrastructure as Code (IaC)** and containerization best practices.
 
 ### 🎓 Learning Context
 *This project was completed as part of my DevOps learning journey, inspired by Imran Teli's course, and serves as a hands-on artifact to demonstrate practical DevOps and containerization skills.*
